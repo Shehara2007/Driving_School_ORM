@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="595.0" prefWidth="839.0" style="-fx-background-color: #192a56;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm">
+    <children>
+        <AnchorPane layoutY="269.0" prefHeight="326.0" prefWidth="840.0" style="-fx-background-color: #aac3f7;">
+            <children>
+                <ComboBox fx:id="lblChooseRole" layoutX="260.0" layoutY="59.0" prefHeight="34.0" prefWidth="270.0" style="-fx-background-radius: 10;" />
+                <TextField fx:id="lblUserName" layoutX="260.0" layoutY="114.0" prefHeight="34.0" prefWidth="270.0" promptText="user_name" style="-fx-background-radius: 10;">
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+                <TextField fx:id="lblEmail" layoutX="260.0" layoutY="167.0" prefHeight="34.0" prefWidth="270.0" promptText="example123@gmail.com" style="-fx-background-radius: 10;">
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+                <TextField fx:id="lblPassword" layoutX="260.0" layoutY="216.0" prefHeight="34.0" prefWidth="270.0" promptText="password" style="-fx-background-radius: 10;">
+               <font>
+                  <Font size="14.0" />
+               </font></TextField>
+                <Label layoutX="83.0" layoutY="66.0" prefHeight="20.0" prefWidth="162.0" text="Please choose your role">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font></Label>
+                <Label layoutX="83.0" layoutY="121.0" text="User Name">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+                <Label layoutX="83.0" layoutY="174.0" text="Email">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+                <Label layoutX="83.0" layoutY="223.0" text="Password">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Label>
+                <Button fx:id="btnLogin" alignment="BOTTOM_LEFT" layoutX="657.0" layoutY="232.0" mnemonicParsing="false" prefHeight="34.0" prefWidth="114.0" style="-fx-background-color: #192a56; -fx-background-radius: 20;" text="Login" textFill="WHITE">
+                    <font>
+                        <Font name="Ebrima Bold" size="18.0" />
+                    </font></Button>
+            <ImageView fitHeight="34.0" fitWidth="36.0" layoutX="727.0" layoutY="233.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="https://img.icons8.com/?size=100&amp;id=XHmHXMYrbnIW&amp;format=png&amp;color=FFFFFF" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="202.0" fitWidth="216.0" layoutX="606.0" layoutY="58.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../../../../../Pictures/Screenshots/Screenshot%202025-09-08%20232111.png" />
+               </image>
+            </ImageView>
+            </children>
+        </AnchorPane>
+      <ImageView fitHeight="186.0" fitWidth="829.0" layoutX="9.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../../../Pictures/Screenshots/Screenshot%202025-09-08%20231843.png" />
+         </image>
+      </ImageView>
+          <Label layoutX="312.0" layoutY="210.0" prefHeight="40.0" prefWidth="216.0" text="____Welcome Back_____" textFill="WHITE">
+              <font>
+                  <Font name="Gabriola" size="36.0" />
+              </font>
+          </Label>
+    </children>
+</AnchorPane>
