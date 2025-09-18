@@ -16,7 +16,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="600" prefWidth="950" style="-fx-background-color: #aac3f7;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.PaymentManage">
+<AnchorPane prefHeight="600" prefWidth="950" style="-fx-background-color: #aac3f7;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.controller.InstructorPageController">
 
     <VBox layoutX="16.8" layoutY="15.2" prefHeight="570.0" prefWidth="919.0" spacing="15" style="-fx-background-color: #aac3f7;" AnchorPane.bottomAnchor="15.0" AnchorPane.leftAnchor="17.0" AnchorPane.rightAnchor="14.0" AnchorPane.topAnchor="15.0">
 
@@ -33,7 +33,7 @@
         <HBox fx:id="imagehbox" alignment="CENTER_RIGHT" prefHeight="218.0" prefWidth="919.0" spacing="20">
             <ImageView fitHeight="259.0" fitWidth="345.0" pickOnBounds="true" preserveRatio="true">
                 <image>
-                    <Image url="@../../../../../../../../../Pictures/Screenshots/Screenshot%202025-09-10%20110631.png" />
+                    <Image url="@Images/Screenshot 2025-09-10 110631.png" />
                 </image>
             </ImageView>
 
@@ -90,7 +90,7 @@
 
         <!-- Buttons -->
         <HBox alignment="CENTER" prefHeight="61.0" prefWidth="919.0" spacing="15">
-            <Button fx:id="btnSave" onAction="#handleAddPayment" prefHeight="38.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Save">
+            <Button fx:id="btnSave" onAction="#manageSavePayment" prefHeight="38.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Save">
                 <font>
                     <Font size="14.0" />
                 </font>
@@ -103,7 +103,7 @@
             </graphic>
             </Button>
 
-            <Button fx:id="btnClear" onAction="#handleClear" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Clear">
+            <Button fx:id="btnClear" onAction="#manageClear" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Clear">
                 <font>
                     <Font size="14.0" />
                 </font>
@@ -116,7 +116,7 @@
             </graphic>
             </Button>
 
-            <Button fx:id="btnUpdate" alignment="CENTER" onAction="#handleUpdatePayment" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Update">
+            <Button fx:id="btnUpdate" alignment="CENTER" onAction="#manageUpdatePayment" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Update">
                 <font>
                     <Font size="14.0" />
                 </font>
@@ -129,7 +129,7 @@
             </graphic>
             </Button>
 
-            <Button fx:id="btnDelete" alignment="CENTER" onAction="#handleDeletePayment" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Delete">
+            <Button fx:id="btnDelete" alignment="CENTER" onAction="#manageDeletePayment" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #333c7c; -fx-text-fill: white;                            -fx-font-weight: bold; -fx-background-radius: 15;" text="Delete">
                 <font>
                     <Font size="14.0" />
                 </font>

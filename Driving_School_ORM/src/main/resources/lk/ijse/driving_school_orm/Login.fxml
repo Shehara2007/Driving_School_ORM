@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="595.0" prefWidth="839.0" style="-fx-background-color: #192a56;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm">
+<AnchorPane prefHeight="595.0" prefWidth="839.0" style="-fx-background-color: #192a56;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.driving_school_orm.controller.LoginPageController">
     <children>
         <AnchorPane layoutY="269.0" prefHeight="326.0" prefWidth="840.0" style="-fx-background-color: #aac3f7;">
             <children>
@@ -56,14 +56,14 @@
             </ImageView>
             <ImageView fitHeight="202.0" fitWidth="216.0" layoutX="606.0" layoutY="58.0" pickOnBounds="true" preserveRatio="true">
                <image>
-                  <Image url="@../../../../../../../../../Pictures/Screenshots/Screenshot%202025-09-08%20232111.png" />
+                  <Image url="@Images/Screenshot 2025-09-08 232111.png" />
                </image>
             </ImageView>
             </children>
         </AnchorPane>
       <ImageView fitHeight="186.0" fitWidth="829.0" layoutX="9.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../../../../../../../../../Pictures/Screenshots/Screenshot%202025-09-08%20231843.png" />
+            <Image url="@Images/Screenshot 2025-09-08 231843.png" />
          </image>
       </ImageView>
           <Label layoutX="312.0" layoutY="210.0" prefHeight="40.0" prefWidth="216.0" text="____Welcome Back_____" textFill="WHITE">
