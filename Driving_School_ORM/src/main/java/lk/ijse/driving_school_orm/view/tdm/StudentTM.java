@@ -16,5 +16,14 @@ public class StudentTM {
         private String address;
         private Date date_of_birth;
         private Date registration_date;
-    }
+
+        public StudentTM(String name, String email, String phone, String address, Date date_of_birth, Date registration_date) {
+                this.name = name;
+                this.email = email;
+                this.phone = phone;
+                this.address = address;
+                this.date_of_birth = date_of_birth;
+                this.registration_date = registration_date;
+        }
+}
 

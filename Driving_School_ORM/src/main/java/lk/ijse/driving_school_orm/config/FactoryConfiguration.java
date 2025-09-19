@@ -1,5 +1,6 @@
 package lk.ijse.driving_school_orm.config;
 
+import lk.ijse.driving_school_orm.entity.Course;
 import lk.ijse.driving_school_orm.entity.Student;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
@@ -14,7 +15,8 @@ public class FactoryConfiguration {
 
         Configuration configuration = new Configuration();
 //        configuration.addAnnotatedClass(Student.class);
-        configuration.addAnnotatedClass(Student.class);
+//        configuration.addAnnotatedClass(Student.class);
+        configuration.addAnnotatedClass(Course.class);
 
         sessionFactory = configuration.buildSessionFactory();
     }
