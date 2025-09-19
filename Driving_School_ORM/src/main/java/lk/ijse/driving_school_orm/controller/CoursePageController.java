@@ -134,6 +134,8 @@ public class CoursePageController implements Initializable {
             showError("Error saving course: " + e.getMessage());
         }
 
+
+
     }
 
     @FXML
